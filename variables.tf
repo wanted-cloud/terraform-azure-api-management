@@ -400,9 +400,9 @@ variable "users" {
 }
 
 variable "subscriptions" {
-  description = "API Management subscriptions at the service root. `api_id` (when provided) must reference an externally-managed API — APIs are out of scope for this module."
+  description = "API Management subscriptions at the service root. `subscription_id` is required and used as the Terraform for_each key — display names are not unique enough. `api_id` (when provided) must reference an externally-managed API — APIs are out of scope for this module."
   type = list(object({
-    subscription_id = optional(string)
+    subscription_id = string
     display_name    = string
     user_id         = optional(string)
     product_id      = optional(string)

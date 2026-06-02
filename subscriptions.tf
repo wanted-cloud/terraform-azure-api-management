@@ -1,5 +1,5 @@
 resource "azurerm_api_management_subscription" "this" {
-  for_each = { for s in var.subscriptions : s.display_name => s }
+  for_each = { for s in var.subscriptions : s.subscription_id => s }
 
   api_management_name = azurerm_api_management.this.name
   resource_group_name = data.azurerm_resource_group.this.name

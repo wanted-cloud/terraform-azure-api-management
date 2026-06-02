@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `var.subscriptions[*].subscription_id` is now required (was optional). Used as the Terraform for_each key to prevent silent collisions when multiple subscriptions share a display name.
+
 ## [0.1.0] - 2026-06-02
 
 ### Added

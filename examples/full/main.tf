@@ -104,10 +104,11 @@ module "template" {
 
   subscriptions = [
     {
-      display_name = "Alice on Starter"
-      user_id      = "alice"
-      product_id   = "starter"
-      state        = "active"
+      subscription_id = "alice-starter"
+      display_name    = "Alice on Starter"
+      user_id         = "alice"
+      product_id      = "starter"
+      state           = "active"
     },
   ]
 

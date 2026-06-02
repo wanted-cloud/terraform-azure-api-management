@@ -622,13 +622,13 @@ Default: `""`
 
 ### <a name="input_subscriptions"></a> [subscriptions](#input\_subscriptions)
 
-Description: API Management subscriptions at the service root. `api_id` (when provided) must reference an externally-managed API — APIs are out of scope for this module.
+Description: API Management subscriptions at the service root. `subscription_id` is required and used as the Terraform for\_each key — display names are not unique enough. `api_id` (when provided) must reference an externally-managed API — APIs are out of scope for this module.
 
 Type:
 
 ```hcl
 list(object({
-    subscription_id = optional(string)
+    subscription_id = string
     display_name    = string
     user_id         = optional(string)
     product_id      = optional(string)
