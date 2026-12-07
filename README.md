@@ -19,13 +19,13 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (>=4.60.0)
+- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (5.7.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (>=4.60.0)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.7.0)
 
 ## Required Inputs
 
@@ -767,34 +767,34 @@ Description: SCM endpoint URL of the API Management service.
 
 The following resources are used by this module:
 
-- [azurerm_api_management.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management) (resource)
-- [azurerm_api_management_backend.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_backend) (resource)
-- [azurerm_api_management_certificate.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_certificate) (resource)
-- [azurerm_api_management_custom_domain.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_custom_domain) (resource)
-- [azurerm_api_management_diagnostic.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_diagnostic) (resource)
-- [azurerm_api_management_email_template.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_email_template) (resource)
-- [azurerm_api_management_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_group) (resource)
-- [azurerm_api_management_identity_provider_aad.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_identity_provider_aad) (resource)
-- [azurerm_api_management_identity_provider_aadb2c.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_identity_provider_aadb2c) (resource)
-- [azurerm_api_management_identity_provider_facebook.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_identity_provider_facebook) (resource)
-- [azurerm_api_management_identity_provider_google.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_identity_provider_google) (resource)
-- [azurerm_api_management_identity_provider_microsoft.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_identity_provider_microsoft) (resource)
-- [azurerm_api_management_identity_provider_twitter.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_identity_provider_twitter) (resource)
-- [azurerm_api_management_logger.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_logger) (resource)
-- [azurerm_api_management_named_value.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_named_value) (resource)
-- [azurerm_api_management_notification_recipient_email.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_notification_recipient_email) (resource)
-- [azurerm_api_management_notification_recipient_user.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_notification_recipient_user) (resource)
-- [azurerm_api_management_openid_connect_provider.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_openid_connect_provider) (resource)
-- [azurerm_api_management_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_policy) (resource)
-- [azurerm_api_management_product.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_product) (resource)
-- [azurerm_api_management_product_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_product_group) (resource)
-- [azurerm_api_management_product_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_product_policy) (resource)
-- [azurerm_api_management_product_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_product_tag) (resource)
-- [azurerm_api_management_redis_cache.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_redis_cache) (resource)
-- [azurerm_api_management_subscription.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_subscription) (resource)
-- [azurerm_api_management_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_tag) (resource)
-- [azurerm_api_management_user.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_user) (resource)
-- [azurerm_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/data-sources/resource_group) (data source)
+- [azurerm_api_management.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management) (resource)
+- [azurerm_api_management_backend.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_backend) (resource)
+- [azurerm_api_management_certificate.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_certificate) (resource)
+- [azurerm_api_management_custom_domain.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_custom_domain) (resource)
+- [azurerm_api_management_diagnostic.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_diagnostic) (resource)
+- [azurerm_api_management_email_template.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_email_template) (resource)
+- [azurerm_api_management_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_group) (resource)
+- [azurerm_api_management_identity_provider_aad.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_identity_provider_aad) (resource)
+- [azurerm_api_management_identity_provider_aadb2c.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_identity_provider_aadb2c) (resource)
+- [azurerm_api_management_identity_provider_facebook.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_identity_provider_facebook) (resource)
+- [azurerm_api_management_identity_provider_google.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_identity_provider_google) (resource)
+- [azurerm_api_management_identity_provider_microsoft.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_identity_provider_microsoft) (resource)
+- [azurerm_api_management_identity_provider_twitter.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_identity_provider_twitter) (resource)
+- [azurerm_api_management_logger.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_logger) (resource)
+- [azurerm_api_management_named_value.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_named_value) (resource)
+- [azurerm_api_management_notification_recipient_email.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_notification_recipient_email) (resource)
+- [azurerm_api_management_notification_recipient_user.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_notification_recipient_user) (resource)
+- [azurerm_api_management_openid_connect_provider.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_openid_connect_provider) (resource)
+- [azurerm_api_management_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_policy) (resource)
+- [azurerm_api_management_product.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_product) (resource)
+- [azurerm_api_management_product_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_product_group) (resource)
+- [azurerm_api_management_product_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_product_policy) (resource)
+- [azurerm_api_management_product_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_product_tag) (resource)
+- [azurerm_api_management_redis_cache.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_redis_cache) (resource)
+- [azurerm_api_management_subscription.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_subscription) (resource)
+- [azurerm_api_management_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_tag) (resource)
+- [azurerm_api_management_user.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_user) (resource)
+- [azurerm_resource_group.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/data-sources/resource_group) (data source)
 
 ## Usage
 
